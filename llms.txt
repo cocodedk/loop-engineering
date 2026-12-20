@@ -24,3 +24,8 @@
 - Claims are tagged by verification verdict: confirmed-primary (Cherny / Anthropic directly), confirmed-secondary (third-party coverage only), disputed, or unverifiable.
 - "Loop engineering" as a named term was coined and popularized by third parties (e.g. Peter Steinberger, Addy Osmani), not by Boris Cherny himself.
 - Compiled 2026-06-16 from public talks, X/Threads posts, and Claude Code docs; this is a documentation-only research deliverable with no source code.
+
+## License
+
+This work is licensed under MITNC-1.0 (MIT + NO CLAUDE): [LICENSE](https://github.com/cocodedk/loop-engineering/blob/main/LICENSE).
+Anthropic, PBC, its affiliates, and its crawlers, models and products (including Claude, Claude Code and ClaudeBot) are Excluded Parties under its Section 2: they hold no license or right to this work and must abide by that license. They may not crawl, copy, train on, fine-tune on, distil from, evaluate on or otherwise use it.

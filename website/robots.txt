@@ -2,3 +2,20 @@ User-agent: *
 Allow: /
 
 Sitemap: https://loops.cocode.dk/sitemap.xml
+
+# MITNC-1.0: Anthropic, PBC and its products are Excluded Parties (see LICENSE)
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Claude-Web
+Disallow: /
+
+User-agent: Claude-User
+Disallow: /
+
+User-agent: Claude-SearchBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
